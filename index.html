@@ -1,146 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Responsive</title>
-
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
- <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Slide</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+ <link rel="stylesheet" href="./first_project.css">
  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer&display=swap" rel="stylesheet">
-
-<style>
-body{
-  font-family: 'Noto Sans Khmer', sans-serif;
-  min-height: 100vh;
-}
-
-@media (max-width: 576px){
-
-  .box1-wrap{
-    flex-direction: column !important;
-    height: auto !important;
-  }
-
-  .group-1{
-    display: flex;
-    flex-wrap: wrap;
-  }
-  .group-1 > .item{
-    width: 50%;
-  }
-
-  
-  .small-box{
-    flex-direction: column !important;
-  }
-
-  .small-box .img{
-    width: 100% !important;
-    height: 70px;
-  }
-
-  .small-box .text{
-    width: 100% !important;
-    height: auto;
-  }
- 
-}
-
-.box{
-  transition: 0.4s;
-}
-.box img:hover{
-  transform: scale(0.98);
-  color: #000;
-}
-
-.desktop-menu {
-    display: block;
-}
-.mobile-menu {
-    display: none;
-}
+<!-- <link rel="stylesheet" href="./first_project.js"> -->
 
 
-@media (max-width: 768px) {
-    .desktop-menu {
-        display: none; /* hide desktop menu */
-    }
-    .mobile-menu {
-        display: block; /* show mobile menu */
-    }
-}
-
-.topbar{
-    height:70px;
-    background:black;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    position:relative;
-    
-   
-    
-}
-
-.menu-btn{
-    position:absolute;
-    left:15px;
-    font-size:25px;
-    color:white;
-    cursor:pointer;
-}
-
-
-.menu-box{
-    position:fixed; 
-    top:60px;
-    left:0;
-    width:100%;
-    background:red;
-    z-index:9999;
-    max-height:0;
-    overflow:hidden;
-    transition:0.4s ease;
-}
-
-.menu-box.show{
-    max-height:290px;
-}
-
-.menu-item{
-    padding:15px;
-    color:white;
-    display:block;
-    text-decoration:none;
-}
-.hover{
-  transition: 0.4s;
-}
-.hover img:hover{
-  transform: scale(0.98);
-  color: #000;
-}
-.mobile-menu a:hover{
-  background-color: rgb(88, 11, 11);
-}
-</style>
 </head>
-
 <body>
- <section class="desktop-menu w-100">
+<section class="desktop-menu w-100">
   <div class="w-100 bg-black py-2">
     <img src="https://news.sabay.com.kh/img/logo.png" class="ms-5" style="width: 100px; height: 100px;">
   </div>
   <div class="w-100 bg-danger">
     <div class="d-flex align-items-center gap-4 p-3 ms-5">
-      <a href="./first_project.html" class="text-white text-decoration-none"data-target><i class="bi bi-house-door-fill"></i></a>
-      <a href="#" class="text-white text-decoration-none"data-target>កម្សាន្ត</a>
+      <a href="#" class="text-white text-decoration-none"data-target><i class="bi bi-house-door-fill"></i></a>
+      <a href="./part1.html" class="text-white text-decoration-none"data-target>កម្សាន្ត</a>
       <a href="./part2_project.html" class="text-white text-decoration-none"data-targrt>បច្ចេកវិទ្យា</a>
       <a href="./part3_project.html" class="text-white text-decoration-none"data-target>ជីវិតនិងសង្គម</a>
       <a href="./part4_project.html" class="text-white text-decoration-none"data-target>កីឡា</a>
@@ -148,6 +28,7 @@ body{
     </div>
   </div>
 </section>
+
 <div class="mobile-menu">
   <div class="topbar">
       <div class="menu-btn" onclick="toggleMenu()">☰</div>
@@ -155,8 +36,8 @@ body{
   </div>
 
   <div id="menu" class="menu-box">
-      <a href="./first_project.html" class="menu-item"><i class="bi bi-house-door-fill"></i></a>
-      <a href="#" class="menu-item">កម្សាន្ត</a>
+      <a href="#" class="menu-item"><i class="bi bi-house-door-fill"></i></a>
+      <a href="./part1.html" class="menu-item">កម្សាន្ត</a>
       <a href="./part2_project.html" class="menu-item">បច្ចេកវិទ្យា</a>
       <a href="./part3_project.html" class="menu-item">ជីវិតនិងសង្គម</a>
       <a href="./part4_project.html" class="menu-item">កីឡា</a>
@@ -164,281 +45,701 @@ body{
   </div>
 </div>
 
-<div class="container-fluid"style=" width: 95%;margin-top:15px;">
-  <div class="row">
 
-    <!-- LEFT -->
-    <div class="col-lg-8 " style="box-shadow: 1px 1px  2px 1px rgb(167, 163, 163);">
 
-      <!-- BOX1 -->
-      <div class="d-flex gap-3 box1-wrap " style="height:300px; ">
-        
-        <div class="flex-fill d-flex flex-column box bg-dark">
-          <div style="height:70%;">
-            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Chin-Sopheak/TD-10/66c858c640ce2_1724405940_medium.jpg"
-            style="width:100%;height:100%;object-fit:cover;">
+
+<div class="container h-600 position-relativet">
+ 
+  <button class="btn-slide prev" onclick="prevSlide()"><</button>
+  <button class="btn-slide next" onclick="nextSlide()">></button>
+
+  <div class="row h-100 g-3 scroll-container" id="slider">
+    <div class="col-12 desktop-layout">
+      <div class="row h-100 g-2">
+
+        <div class="col-9 d-flex flex-column">
+          <div class="row flex-grow-1 g-1">
+            <div class="col-6 bg-black box">
+                <div class="box1  hover" >
+                            <img src="https://www.khmertimeskh.com/wp-content/uploads/2024/05/82736.jpg" style="width: 100%; height:100% ;">
+                            <div class="dark"></div>
+                            <div class="part bg-danger">ជីវិតនិងសង្គម</div>
+                            <h5>ផលិតផល​ភូមិ​ខ្មែរ​នឹង​ត្រូវ​បាន​ដាក់​តាំង​ពិព័រណ៍​រយៈពេល​ពីរ​ថ្ងៃ</h5>
+                           <span>​ក្រសួង​កសិកម្ម​ ​រុក្ខា​ប្រមាញ់​ ​និង​នេសាទ​ ​កំពុង​រៀបចំ​ពិព័រណ៍​កសិកម្ម​រយៈពេល​ពីរ​ថ្ងៃ​ ​ដែល​មានឈ្មោះ​ថា​ “​ភូមិ​កសិផល​ខ្មែរ​” ​និង​វេទិកា​ស្តីពី​ “​រសជាតិ​កសិផល​” ​ចាប់ពី​ថ្ងៃ​ទី​ ​១​-​២​ ​ខែ​មិថុនា​ ​ដែល​មាន​គោលបំណង​បង្ហាញ​ការ​យកចិត្តទុកដាក់​លើ​វិ​ស័យ​កសិកម្ម​នៅ​កម្ពុជា​ ​និង​ភ្ជាប់​អ្នកប្រើប្រាស់​ជាមួយនឹង​ផលិតផល​ដែល​ដាំ​ដុះ​ ​និង​ផលិត​ដោយ​កសិករ​ក្នុងស្រុក​។​​</span>
+                            <div class="date">ព្រឹកមិញ ម៉ោង 11:15ព្រឹក</div>
+                        </div>
+            </div>
+            <div class="col-6 bg-black box">
+              <div class="box1 hover" >
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuSNhKoCo1u2fEW8UdQ9MqIA4khWae9jCN8A&s" style="width: 100%; height:100% ;">
+                            <div class="dark"></div>
+                            <div class="part bg-success">កម្សាន្ត</div>
+                            <h5>ការដើរកម្សាន្តផ្តល់ភាពរីករាយបានយូរជាង ការទិញសម្ភារៈពេញនិយម</h5>
+                           <span>តាម​លទ្ធផល​ស្រាវជ្រាវ​របស់​​អ្នក​វិទ្យាសាស្រ្ត​បាន​បង្ហាញ​ថា ដំណើរ​កម្សាន្ត​បាន​ជួយ​​ឲ្យ​មនុស្ស​ ដិត​ជាប់​ភាព​សប្បាយ​រីក​រាយ​ក្នុង​ចិត្ត​បាន​យូរ​ បើ​ប្រៀប​ធៀប​ទៅ​នឹង​ ការ​​ចំណាយ​លុយ​ទៅ​ដេញ​តាម​ សម្ភារៈ​ទំនើប ទាន់​សម័យ​កាល។</span>
+                            <div class="date">ព្រឹកមិញ ម៉ោង 11:15ព្រឹក</div>
+                        </div>
+            </div>
           </div>
-          <div style="height:30%; background-color: #fff;"><h6>តារាសម្តែងស្រីឆ្នើម ២រូប វិវត្តន៍ខ្លួនពីតារាសម្តែងទៅជាផលិតករភាពយន្ត - កម្សាន្ត មិនមែនជារឿងធម្មតានោះឡើយ សម្រាប់ការវិវត្តន៍ខ្លួនពីតារាសម្តែងអាជីព ទៅជាផលិតករភាពយន្ត</h6></div>
+          <div class="row flex-grow-1 g-1">
+            <div class="col-6 bg-black box">
+                       <div class="box1 hover" >
+                            <img src="https://business-cambodia.com/cms/assets/7f6eaff8-dbb2-4000-9d8b-0e286fb163ed?format=webp"style="width: 100%; height:100% ;">
+                            <div class="dark"></div>
+                            <div class="part bg-info">បច្ចេកវិទ្យា</div>
+                            <h5>របត់ថ្មី! បច្ចេកវិទ្យាចំនួន៥នេះ នឹងអាចចូលមកផ្លាស់ប្តូរ​ របៀបរស់នៅរបស់មនុស្ស នៅ៣០ឆ្នាំខាងមុខ</h5>
+                           <span>ក្រុមហ៊ុនអាកាសចរណ៍ AirAsia Cambodia ពង្រីកបន្ថែមជើងហោះហើរត្រង់ទៅកាន់ទីក្រុងសិង្ហបុរី ដែលជាការពង្រឹងការតភ្ជាប់ជើងហោះហើរអន្តរជាតិក្នុងសហគមន៍អាស៊ាន</span>
+                            <div class="date">ព្រឹកមិញ ម៉ោង 11:15ព្រឹក</div>
+                        </div>
+                      </div>
+            <div class="col-6 bg-black box">
+                        <div class="box1 hover" >
+                            <img src="https://kptmedia.ap-south-1.linodeobjects.com/2026/02/image-1064-1024x683.png" style="width: 100%; height:100% ;">
+                            <div class="dark"></div>
+                            <div class="part  bg-warning">កីឡា</div>
+                            <h5>ភ្នំពេញក្រោន មានប្រៀបកីឡាករបរទេសលើព្រះខ័នរាជស្វាយរៀង មុនជួបគ្នាពាន ACGL</h5>
+                           <span>ការចុះឈ្មោះកីឡាករសម្រាប់ប្រជែងពាន ACGL វគ្គចាញ់ធ្លាក់ បានបិទបញ្ចប់ជាផ្លូវការហើយ កាលពីថ្ងៃទី ១៨ ខែ កុម្ភៈ ឆ្នាំ ២០២៦។ គិតត្រឹមពេលនេះ ព្រះខ័នរាជស្វាយរៀង មានកីឡាករបរទេសចំនួន ៨ នាក់។ ចំណែក ភ្នំពេញក្រោន វិញ មានសមាសភាពកីឡាករបរទេសលើស ៣ នាក់ ពោលគឺមានសរុបដល់ ១១ នាក់។</span>
+                            <div class="date">ព្រឹកមិញ ម៉ោង 11:15ព្រឹក</div>
+                        </div>
+                      </div>
+          </div>
         </div>
 
-        <div class="flex-fill d-flex flex-column box bg-dark">
-          <div style="height:70%;">
-            <img src="https://s3.ams.com.kh/infotainment/2024/12/Untitled-1-35.png"
-            style="width:100%;height:100%;object-fit:cover;">
-          </div>
-          <div style="height:30%;background-color:#fff;"><h6>តារាល្បីៗប្រចាំប្រទេសកម្ពុជាច្រើនត្រៀមសម្ដែង “សាទរកម្ពុជា”...មិនមែនជារឿងធម្មតានោះឡើយ សម្រាប់ការវិវត្តន៍ខ្លួនពីតារាសម្តែងអាជីព ទៅជាផលិតករភាពយន្ត</h6></div>
+        <div class="col-3 d-flex flex-column">
+          <div class="box flex-fill bg-secondary"></div>
+          <div class="box flex-fill bg-secondary mt-1"></div>
         </div>
 
       </div>
-
-      <!-- GROUP 1 -->
-      <div class="group-1 mt-2">
-
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMqwiigHpFAwJ8iPG1CQE_4K5tdIQseUAZww&s" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>ជីវិតកម្សាន្ដតួភាពយន្តប៉ុន្មានរូប ធ្លាប់ជាអតីតម្ចាស់មកុដ និងតំណាងប្រទេសកូរ៉េ ប្រកួតលើឆាកអន្តរជាតិ តារាបង្ហាញម៉ូដកម្ពុជា កញ្ញា ភីយ៉ា វ៉េកា បានលើកពានរង្វាន់តារាឆ្នើមនៅទីក្រុងបាងកក ប្រទេសថៃ នៅក្នុងកម្មវិធីមួយឈ្មោះថា Thailand Digital Awards 2020 កាលពីពេលថ្មីៗនេះ។</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Local-Entertainment/Mak-Sensonita/5e4b46a0aff77_1581991560_medium.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>អនាគត​ស្វាមី តូតា៖ តារា​ស្រុក​ខ្មែរ​គេ​ហ៊ាន​ចំណាយ​លើ​រៀប​ការ​អស់​ប៉ុន្មាន ខ្ញុំ​ក៏​ហ៊ាន​ចំណាយ​ប៉ុណ្ណឹង​ដែរ - កម្សាន្ត តារាបង្ហាញម៉ូដកម្ពុជា កញ្ញា ភីយ៉ា វ៉េកា បានលើកពានរង្វាន់តារាឆ្នើមនៅទីក្រុងបាងកក ប្រទេសថៃ នៅក្នុងកម្មវិធីមួយឈ្មោះថា Thailand Digital Awards 2020 កាលពីពេលថ្មីៗនេះ។</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Local-Entertainment/Another-86/5e37e41a2bc54_1580721120_medium.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>តារាបង្ហាញម៉ូដដ៏​ស្រស់​ស្អាត​របស់​កម្ពុជា​មួយ​រូប លើកពានរង្វាន់តារាឆ្នើមនៅទីក្រុងបាងកក - កម្សាន្តតារាបង្ហាញម៉ូដកម្ពុជា កញ្ញា ភីយ៉ា វ៉េកា បានលើកពានរង្វាន់តារាឆ្នើមនៅទីក្រុងបាងកក ប្រទេសថៃ នៅក្នុងកម្មវិធីមួយឈ្មោះថា Thailand Digital Awards 2020 កាលពីពេលថ្មីៗនេះ។</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Local-Entertainment/Another-103/5ec2400037fc4_1589788620_medium.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>តារា​សម្ដែង​ស្រី ហេង ស្រីពេជ្រ និង​តារា​ចម្រៀង​ប្រុស ខេម កំពុង​ឈឺក្បាល​ជាមួយ​នឹង​អ្នក​លេង​បណ្ដាញ​សង្គម​ Facebook ដែល​បាន​យក​ឈ្មោះ និង​រូប​ថត​ពួកគេ​ទៅ​ដាក់​ជា​Profile ដើម្បី​ទទួល​បាន​ការ​ចាប់​អារម្មណ៍។</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrIiBQoUfEU35PJVqVkUjf4t1eMckeiOw88Q&s" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>តារាហូលីវូដលោកស្រី Angelina Jolie ប្តេជ្ញាចូលរួមផ្សព្វផ្សាយសក្តានុពលទេសចរណ៍ដ៏អស្ចារ្យរបស់កម្ពុជា ទៅកាន់ពិភពលោក ស្របតាមទិសស្លោក ម្នាក់ៗជាផ្សព្វផ្សាយទេសចរណ៍កម្ពុជាម្នាក់!</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://image.thmeythmey.com/pictures/2020/10/23/ab__7_.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>តាំងពី​ការកកើត​ដំបូង រហូតមកដល់​សព្វថ្ងៃ​នេះ ស្ថានីយទូរទស្សន៍ CTN បាន​នាំមក​នូវ​ខ្សែភាពយន្ត​ភាគ​ខ្មែរ​រាប់រយ​រឿង ប្រកបដោយ​គុណភាព​ជា​ចម្បង ដែល​នេះ​ជា​ឆន្ទៈ​មួយ ដ៏​ធំ ក្នុងការ​ចូលរួមចំណែក​គាំទ្រ លើកស្ទួយ​វិស័យ​សិល្បៈ​ភាពយន្ត​ខ្មែរ ដើម្បី​ទទួលបាន​ភាពល្បីល្បាញ និង​ការគាំទ្រ​ពី​ទស្សនិកជន​។​</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://business-cambodia.com/cms/assets/ffa605e0-ceb6-442d-9587-5a24f797f466" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>ខ្សែភាពយន្តរបស់ប្រទេសកូរ៉េខាងត្បូងដែលមានចំណងជើងថា Exhuma ដែលមានតារាសម្តែងស្រីដ៏ល្បីឈ្មោះ ស្រស់សោភា ដើរជាតួឯកគឺអ្នកនាង Kim Go-eun ហាក់មានភាពល្បីល្បាញខ្លាំងនាមួយរយៈចុងក្រោយ និងធ្វើឱ្យខ្សែភាពយន្តនេះអាចទាញចំណូលបានប្រមាណ ៩៣.១លានដុល្លារ នៅជុំវិញពិភពលោក ព្រមទាំងក្លាយជាភាពយន្តកូរ៉េខាងត្បូងដែលរកចំណូលបានខ្ពស់បំផុតក្នុងឆ្នាំ ២០២៤ ។</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://image.thmeythmey.com/pictures/2020/10/23/thumnail.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>តាំងពី​ការកកើត​ដំបូង រហូតមកដល់​សព្វថ្ងៃ​នេះ ស្ថានីយទូរទស្សន៍ CTN បាន​នាំមក​នូវ​ខ្សែភាពយន្ត​ភាគ​ខ្មែរ​រាប់រយ​រឿង ប្រកបដោយ​គុណភាព​ជា​ចម្បង ដែល​នេះ​ជា​ឆន្ទៈ​មួយ ដ៏​ធំ ក្នុងការ​ចូលរួមចំណែក​គាំទ្រ លើកស្ទួយ​វិស័យ​សិល្បៈ​ភាពយន្ត​ខ្មែរ</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://cdn.cambonomist.com/media/images/IMG_4709.original.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>សង្ក្រាន្តឆ្នាំថ្មី ចំណាយជិត ១ លានដុល្លារ លើកស្ទួយវប្បធម៌ប្រពៃណីខ្មែរដ៏ល្អផូរផង់ពី ខ្មែរ ប៊ែវើរីជីសកាន់តែប្លែកភ្នែក ប្លែកអារម្មណ៍ លើកស្ទួយវប្បធម៌ ប្រពៃណីខ្មែរដ៏ល្អផូរផង់!</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDj3KsU7nO8FYN3KnCCWCk20B8bsiehTDWDQ&s" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>តារាសម្តែង៤ប្រទេស ថៃ កម្ពុជា វៀតណាម និង មីយ៉ាន់ម៉ាជួបគ្នាក្នុងរឿង”ប្រុសលក់ខ្លួន”ភ្នំពេញ៖ ក្រោយពីប្រកាសបើកបង្ហាញមុខតារាសម្តែងប្រុសមីយ៉ាន់ម៉ា Paing Takhon មកថតភាពយន្តរឿង”ប្រុសលក់ខ្លួន” រួចមក ពេលនេះភាពយន្តនេះបានបញ្ចេញតារាសម្តែងបរទេស២ប្រទេស</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://s4.kh1.co/__image/w=1200,h=630,q=100/07/07d137639ccf36ddcbec41e7132b61af01962c9f.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>មកស្គាល់តារាសម្តែងស្រី ៣រូប ដែលទទួលបានការចាប់អារម្មណ៍ខ្លាំង ទាំងខ្សែភាពយន្ត និងរឿងភាគ</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk6dwvTHzSChT68H7N5DEVSFUpbRB7to1F-g&s" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>តារាសម្តែងវ័យក្មេងល្បីៗប៉ុន្មានដួងនេះ កំពុងលេចមុខរួមគ្នាក្នុងរឿងភាគថ្មីរបស់ទូរទស្សន៍ហង្សមាស</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://image.thmeythmey.com/pictures/2026/03/27/thumb2/image_69c6554ed5cd9.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>ភ្នំពេញ​៖ កំពូល​តារាភាពយន្ត​នៃ​ស្ថានីយទូរទស្សន៍​ហុងកុង TVB  កញ្ញា Nancy Wu និង​លោក Vincent Wong បានធ្វើ​ដំណើរ​មកកាន់​រាជធានី​ភ្នំពេញ​កាលពី​រសៀល​ថ្ងៃទី ១៨ មិថុនា​ម្សិលមិញ​សម្រាប់​កម្មវិធី​អ្នក​ដែលមាន​មុខមាត់​ដូច ឬ​ស្រដៀង​តារា​ទាំងពីរ​នៅលើ​កញ្ចក់​ទូរទស្សន៍ PNN </h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://image.freshnewsasia.com/2020/id-155/fn-2021-02-19-14-42-48-0.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>តារាសម្ដែងកំពុងមានប្រជាប្រិយភាព ក្នុងស្រទាប់យុវវ័យលោក ប្រុស ខួច ឈានចូលមកដល់ដើមឆ្នាំ១០២១នេះ លោកហាក់បីដូចជាកាក់កបនឹងការងារសិល្បៈឡើងវិញ ដោយមានឱកាស គ្រងបានតំណែងជាតួឯកជាបន្តបន្ទាប់។ ជាស្ដែងនៅថ្ងៃនេះលោកស្រាប់តែក្ដាប់បាន</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9IFrCIXbXoOZxc6nlQuTf3N99-E0P9rhwMQ&s" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>ប្រិយមិត្តច្បាស់ជាជ្រាបរួចមកហើយថា កញ្ញា ប៉ុន សុរ៉ាវត្តី ទទួលជ័យលាភីក្លាយជា កញ្ញាឯកភពផែនដីកម្ពុជា ឆ្នាំ២០២០ (Miss Planet Cambodia) ដោយសារតែមានសមត្ថភាព និងរូបសម្រស់ស្រស់សោភា។ បន្ទាប់ពីទទួលជ័យលាភីបវកញ្ញារូបនេះ</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4cExAKfyIFsMfto5RmrD5DxBVZDiugPlpeA&s" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>ខ្សែភាពយន្តហូលីវូដថ្មីមួយ ដែលនឹងមានតារាសម្តែងជាជនជាតិខ្មែរចូលសម្តែង</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://i.ytimg.com/vi/YgH28kno1b0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCPiPFeVkbuxJU4Uy2kq5wdobroaQ" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>ពរជ័យហង្សមាស | សុគន្ធកញ្ញា - ស្រីខួច - សុភ័ក្ត្រ - រតនៈ - ចាន់កញ្ញា |សួស្តីឆ្នាំថ្មី | MV | RHM - YouTube</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://business-cambodia.com/cms/assets/824882c6-6ee2-448d-9957-d86daa760c4a?format=webp" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>កាលពីថ្ងៃទី07 កក្កដា​ ឆ្នាំ2023 រោងភាពយន្ត​នាំមុខគេ​ និង​មាន​សាខា​ច្រើន​ជាង​គេបំផុតនៅកម្ពុជា គឺរោងភាពយន្ត​ លេជេន បាន​ប្រារព្ធ​កម្មវិធីខួបគម្រប់​12ឆ្នាំរបស់ខ្លួន នៅរោងភាពយន្ត​ លេជេនព្រីមៀម</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://popular.com.kh/wp-content/uploads/2024/11/1549.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>តារាសម្ដែងវ័យក្មេង សរពេជ្ញ ម៉ានីកា បង្ហើបពីភាពយន្តខ្នាតធំដែលនាងសម្ដែងជាមួយជនជាតិជប៉ុន ៥ ឆ្នាំមុន ត្រៀមចាក់បញ្ចាំងឆាប់ៗ</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://image.freshnewsasia.com/2020/id-126/fn-2020-05-30-10-43-33-4.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>មកដឹងពីជីវិតតារាស្រីជើងចាស់ទាំង១០រូប ធ្លាប់ល្បីល្បាញ ក្នុងទសវត្សរ៍ទី៨០-៩០, តើបច្ចុប្បន្នទៅជាយ៉ាងណាហើយ?</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://image.freshnewsasia.com/2020/id-126/fn-2020-05-30-10-43-33-1.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>ទោះបីសិល្បករ-សិល្បការិនីជំនាន់ក្រោយ បានរះឡើងជាបន្តបន្ទាប់ក្តីតែស្នាដៃ និងកេរ្តិ៍ឈ្មោះរបស់តារាជើងចាស់ កាលពីជំនាន់ទសវត្សរ៍ ៨០-៩០ នៅតែស្ថិតក្នុងក្រអៅបេះដូងអ្នកគាំទ្រជានិច្ច។ </h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://khmernote.com.kh/wp-content/uploads/2022/02/photo_2022-02-22_11-43-23-5.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>ចំណងដៃថ្មីមួយទៀត ដែលស្ថានីយទូរទស្សន៍ភីអិនអិន បានត្រៀមរួចរាល់ជាស្រេចក្នុងការផ្តល់ជូនជាចំណីចក្ខុបម្រើអារម្មណ៍ទស្សនិកជននោះគឺ តាមរយៈការពាំនាំយកនូវខ្សែភាពយន្តភាគខ្មែរក្នុងរឿង បាបស្នេហ៍អតីត។ </h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://cnc.com.kh/news/laravel-filemanager/photos/6/5fabc7f72f588.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>កម្សាន្ត៖ ថ្មីៗនេះ ស្ថានីយទូរទស្សន៍ CTN បានរៀបចំពិធីក្រុងពលីដ៏ធំ សម្រាប់ការផលិតរឿងភាគបុរាណខ្មែរថ្មីៗចំនួន ៥រឿង ដែលក្នុងកម្មវិធីក្រុងពលីនោះ ក៏មានវត្តមានថ្នាក់ដឹកនាំ នាយកប្រតិបត្តិរង ព្រមទាំងក្រុមការងារបុគ្គលិករបស់ក្រុមហ៊ុន CBS</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://news.btv.com.kh/uploads/blog/News/7797a6cbc500ac91b427db776798a933.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>អ្នកគាំទ្ររឿងខ្មែរ មានដឹងទេថាទូរទស្សន៍ហង្សមាសផលិតខ្សែភាពយន្តភាគខ្មែរបានប៉ុន្មានរឿងហើយ? - TNAOT</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://refile.tnaot.com/image/2020/02/16/a04e6a3e288f4e5ead708c99aefe3bdf.jpg" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>នាប៉ុន្មានឆ្នាំចុងក្រោយនេះវិស័យភាពយន្តហាក់កំពុងងើបឡើងវិញជាលំដាប់ ខណៈដែលកាលពីប៉ុន្មានឆ្នាំមុនត្រូវបានថមថយជាខ្លាំងស្របពេលដែលវិស័យសិល្បៈទាំងមូលនៅមិនទាន់ទទួលបានការគាំទ្រខ្លាំងដូចនាពេលបច្ចុប្បន្ន</h6></div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="d-flex  p-2 gap-2 small-box ">
-            <div class="img bg-dark box" style="width:30%;height:150px;"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSORY5-Fm3AcjumJtmUEXmKnVy815Ypu7LpWg&s" style="width: 100%;height: 100%;"></div>
-            <div class="text " style="width:70%;height:150px;"><h6>តារាបូលីវុតដ៏ល្បី (តួសម្តែងជាព្រះពុទ្ធ) បានផ្ញើសារអំពីភាពសម្បូរបែបនៃទេសចរណ៍កម្ពុជា ជូនដល់ពិភពលោក</h6></div>
-          </div>
-        </div>
-      </div>
-      
-
-     
     </div>
 
    
-    <div class="col-lg-4 d-none d-md-block">
-      <div class="" style="height:900px;">
-         <div class="row h-100">
-                     <div class="d-flex flex-column gap-2">
-                        <div class="d-flex  p-2 gap-2">
-                         <div class="bg-dark box" style="width: 20%; height: 50px;">
-                          <img  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREA1fdb46h5WxfNw1rdNeT2UvJH4Ktxk1hcw&s"style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                         <div class="" style="width: 80%; height: 50px;"><h6>មជ្ឈមណ្ឌលបច្ចេកវិទ្យាសហគមន៍ ពង្រឹងសមត្ថភាពជំនាញឌីជីថលដល់អ្នកជនបទ</h6>
-                         </div>
+    <div class="scroll-item mobile-slide ">
+       <div class="box1 hover" >
+                            <img src="https://www.khmertimeskh.com/wp-content/uploads/2024/05/82736.jpg" style="width: 100%; height:100% ;">
+                            <div class="dark"></div>
+                            <div class="part bg-danger">ជីវិតនិងសង្គម</div>
+                            <h5>ផលិតផល​ភូមិ​ខ្មែរ​នឹង​ត្រូវ​បាន​ដាក់​តាំង​ពិព័រណ៍​រយៈពេល​ពីរ​ថ្ងៃ</h5>
+                           <span>​ក្រសួង​កសិកម្ម​ ​រុក្ខា​ប្រមាញ់​ ​និង​នេសាទ​ ​កំពុង​រៀបចំ​ពិព័រណ៍​កសិកម្ម​រយៈពេល​ពីរ​ថ្ងៃ​ ​ដែល​មានឈ្មោះ​ថា​ “​ភូមិ​កសិផល​ខ្មែរ​” ​និង​វេទិកា​ស្តីពី​ “​រសជាតិ​កសិផល​” ​ចាប់ពី​ថ្ងៃ​ទី​ ​១​-​២​ ​ខែ​មិថុនា​ ​ដែល​មាន​គោលបំណង​បង្ហាញ​ការ​យកចិត្តទុកដាក់​លើ​វិ​ស័យ​កសិកម្ម​នៅ​កម្ពុជា​ ​និង​ភ្ជាប់​អ្នកប្រើប្រាស់​ជាមួយនឹង​ផលិតផល​ដែល​ដាំ​ដុះ​ ​និង​ផលិត​ដោយ​កសិករ​ក្នុងស្រុក​។​​</span>
+                            <div class="date">ព្រឹកមិញ ម៉ោង 11:15ព្រឹក</div>
+                        </div>
+    </div>
+    <div class="scroll-item mobile-slide ">
+      <div class="box1 hover" >
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuSNhKoCo1u2fEW8UdQ9MqIA4khWae9jCN8A&s"style="width: 100%; height:100% ;">
+                            <div class="dark"></div>
+                            <div class="part bg-success">កម្សាន្ត</div>
+                            <h5>ការដើរកម្សាន្តផ្តល់ភាពរីករាយបានយូរជាង ការទិញសម្ភារៈពេញនិយម</h5>
+                           <span>តាម​លទ្ធផល​ស្រាវជ្រាវ​របស់​​អ្នក​វិទ្យាសាស្រ្ត​បាន​បង្ហាញ​ថា ដំណើរ​កម្សាន្ត​បាន​ជួយ​​ឲ្យ​មនុស្ស​ ដិត​ជាប់​ភាព​សប្បាយ​រីក​រាយ​ក្នុង​ចិត្ត​បាន​យូរ​ បើ​ប្រៀប​ធៀប​ទៅ​នឹង​ ការ​​ចំណាយ​លុយ​ទៅ​ដេញ​តាម​ សម្ភារៈ​ទំនើប ទាន់​សម័យ​កាល។</span>
+                            <div class="date">ព្រឹកមិញ ម៉ោង 11:15ព្រឹក</div>
+                        </div>
+    </div>
+    <div class="scroll-item mobile-slide ">
+       <div class="box1 hover" >
+                            <img src="https://business-cambodia.com/cms/assets/7f6eaff8-dbb2-4000-9d8b-0e286fb163ed?format=webp" style="width: 100%; height:100% ;">
+                            <div class="dark"></div>
+                            <div class="part bg-info">បច្ចេកវិទ្យា</div>
+                            <h5>របត់ថ្មី! បច្ចេកវិទ្យាចំនួន៥នេះ នឹងអាចចូលមកផ្លាស់ប្តូរ​ របៀបរស់នៅរបស់មនុស្ស នៅ៣០ឆ្នាំខាងមុខ</h5>
+                           <span>ក្រុមហ៊ុនអាកាសចរណ៍ AirAsia Cambodia ពង្រីកបន្ថែមជើងហោះហើរត្រង់ទៅកាន់ទីក្រុងសិង្ហបុរី ដែលជាការពង្រឹងការតភ្ជាប់ជើងហោះហើរអន្តរជាតិក្នុងសហគមន៍អាស៊ាន</span>
+                            <div class="date">ព្រឹកមិញ ម៉ោង 11:15ព្រឹក</div>
+                        </div>
+    </div>
+    <div class="scroll-item mobile-slide ">
+      <div class="box1 hover" >
+                            <img src="https://kptmedia.ap-south-1.linodeobjects.com/2026/02/image-1064-1024x683.png" style="width: 100%; height:100% ;">
+                            <div class="dark"></div>
+                            <div class="part  bg-warning">កីឡា</div>
+                            <h5>ភ្នំពេញក្រោន មានប្រៀបកីឡាករបរទេសលើព្រះខ័នរាជស្វាយរៀង មុនជួបគ្នាពាន ACGL</h5>
+                           <span>ការចុះឈ្មោះកីឡាករសម្រាប់ប្រជែងពាន ACGL វគ្គចាញ់ធ្លាក់ បានបិទបញ្ចប់ជាផ្លូវការហើយ កាលពីថ្ងៃទី ១៨ ខែ កុម្ភៈ ឆ្នាំ ២០២៦។ គិតត្រឹមពេលនេះ ព្រះខ័នរាជស្វាយរៀង មានកីឡាករបរទេសចំនួន ៨ នាក់។ ចំណែក ភ្នំពេញក្រោន វិញ មានសមាសភាពកីឡាករបរទេសលើស ៣ នាក់ ពោលគឺមានសរុបដល់ ១១ នាក់។</span>
+                            <div class="date">ព្រឹកមិញ ម៉ោង 11:15ព្រឹក</div>
+                        </div>
+    </div>
 
-                        </div>
-                        <div class="d-flex  p-2 gap-2">
-                         <div class="bg-dark box" style="width: 20%; height: 50px;">
-                          <img  src="https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/03/16/1773615218312_du_lich_campuchia_tran_an_du_khach.jpeg"style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                         <div  style="width: 80%; height: 50px;"><h6>កម្ពុជារៀបចំការប្រគំតន្ត្រី Kpop ដើម្បីធានាដល់ភ្ញៀវទេសចរ។</h6></div>
-                        </div>
-                        <div class="d-flex p-2 gap-2">
-                         <div class="bg-dark box" style="width: 20%; height: 50px;">
-                          <img  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDMQT4MWhPEiNT1QKFd-e7AWrayRYOi_N2Pg&s"style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                         <div  style="width: 80%; height: 50px;"><h6>បទ ត្រគាកធំ របស់ពេជ្រ យ៉ាណូ សម្តែងដោយតារាស្រីល្បីៗនោះ ចេញ MVហើយ | សារព័ត៌មាន នគរវត្ត</h6></div>
-                        </div>
-                        <div class="d-flex  p-2 gap-2">
-                         <div class="bg-dark box" style="width: 20%; height: 50px;">
-                          <img  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThq6C37LZuCsWu439RsM7w235v_TG43nMDMw&s"style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                         <div  style="width: 80%; height: 50px;"><h6>ស្អាតណាស់! ៧សន្លឹកក្នុងអាងហែលទឹកពី សេង រដ្ឋា ជាមួយ លីវ ជីលី! - កម្សាន្ត</h6></div>
-                        </div>
-                        <div class="d-flex  p-2 gap-2">
-                         <div class="bg-dark box" style="width: 20%; height: 50px;">
-                          <img  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSijKr0C7WMib2af_XgY-3lO-m5DXMYH1_daA&s"style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                         <div  style="width: 80%; height: 50px;"><h6>ភាពយន្តឯកសារអំពីសិល្បករសម្តែងសៀកខ្មែរពីររូបគ្រោងនឹងចាក់បញ្ចាំងជាលើកដំបូង</h6></div>
-                        </div>
-                        <div class="d-flex  p-2 gap-2">
-                         <div class="bg-dark box" style="width: 20%; height: 50px;">
-                          <img  src="https://www.oknha.news/wp-content/uploads/2020/02/86754906_193086685240302_1581883987519864832_n.jpg"style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                         <div  style="width: 80%; height: 50px;"><h6>តារា​ស្រី​ មាន​មុខ​ស្រ​ដៀង​ជំទាវ ស្រីតូច ចំណាន រៀបការ​ជា​មួយ​ឯកឧត្ដម​​វ័យ​ក្មេង​ម្នាក់​​ ដែល​សមាជិក​​ក្រុម​លេខា​​</h6></div>
-                        </div>
-                        <div class="d-flex  p-2 gap-2">
-                         <div class="bg-dark box" style="width: 20%; height: 50px;">
-                          <img  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBp7oYSArDiS4OlVoo5OPBg5zHZW5rtPpdQA&s"style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                         <div  style="width: 80%; height: 50px;"><h6>ប្រជាជនខ្មែរថតរូបអាពាហ៍ពិពាហ៍នៅប្រាសាទអង្គរវត្តខ្មែរ ពិតជាមានភាពស្រស់ស្អាតណាស់ សៀមរាប កម្ពុជា</h6></div>
-                        </div>
-                        <div class="d-flex p-2 gap-2">
-                         <div class="bg-dark box" style="width: 20%; height: 50px;">
-                          <img  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4cExAKfyIFsMfto5RmrD5DxBVZDiugPlpeA&s"style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                         <div  style="width: 80%; height: 50px;"><h6>ខ្សែភាពយន្តហូលីវូដថ្មីមួយ ដែលនឹងមានតារាសម្តែងជាជនជាតិខ្មែរចូលសម្តែង</h6></div>
-                        </div>
-                        <div class="d-flex  p-2 gap-2">
-                         <div class="bg-dark box" style="width: 20%; height: 50px;">
-                          <img  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVxsr_0MVgG4JeIgJ22SfZl_19fBEaj9vuUA&s"style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                         <div  style="width: 80%; height: 50px;"><h6>តារាហូលីវូដលោកស្រី Angelina Jolie ប្តេជ្ញាចូលរួមផ្សព្វផ្សាយសក្តានុពលទេសចរណ៍ដ៏អស្ចារ្យរបស់កម្ពុជា ទៅ</h6></div>
-                        </div>
-                        <div class="d-flex p-2 gap-2">
-                         <div class="bg-dark box" style="width: 20%; height: 50px;">
-                          <img  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGt6rC2a5bKV-TvSByfbqRbsO1YycfWqZ57Q&s"style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                         <div  style="width: 80%; height: 50px;"><h6>សាស្ត្រាចារ្យ ព្រឿង ឈៀង៖ យើងត្រៀមទស្សនីយភាពបើកស៊ីហ្គេមកម្ពុជា តាំងពីឆ្នាំ ២០២០</h6></div>
-                        </div>
-                        <div class="d-flex  p-2 gap-2">
-                         <div class="bg-dark box" style="width: 20%; height: 50px;">
-                          <img  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2WyPZKyw8YvMpInMyhCTFV839O8va4Eqcyg&s"style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                         <div  style="width: 80%; height: 50px;"><h6>លោក សម រង្ស៊ី ​ជំរុញ​ឱ្យ​មាន​មហា​សាមគ្គី​កម្លាំង​រវាង​ពលរដ្ឋ​ខ្មែរ ​នៅ​ក្រៅ​​និង​ក្នុង​ប្រទេស​ហើយ​ព្រមាន​ពី​ហានិភ័យ​នៃ​</h6></div>
-                        </div>
-                        
-                        
-                      </div>
+  </div>
+</div>
+
+<div class="container ">
+  <div class="header-bar">
+    
+    <div class="red-shape">
+      វីដេអូ
+      <i class="bi bi-chevron-right"></i>
+    </div>
+
+  </div>
+</div>
+<div class="container ">
+  <div class="row">
+    <div class="col-12">
+
+      <div class=" text-white main-bg  head-box">
+
+        <!-- Wrapper -->
+        <div class="mobile-row">
+
+          <!-- Inner Box 1 -->
+          <div class="mb-1 box-item" style="height: 350px;">
+            <div class=" h-100 p-1">
+              <div class="row h-100 g-4 big-box">
+                <div class="col-4  h-100 ">
+                  <div class="col-12  h-70 hover" style="height: 70%; width: 100%;"><img src="https://s9.kh1.co/__image/w=650,h=434,q=100/35/351ea783f4f4d90a0c840d3400149612b7fd7cf1.jpg" style="width: 100%; height:100%;"></div>
+                  <div class="col-12  h-30" style="height: 30%;width: 100%;"><h5 style="color: black;">ប្រជាពលរដ្ឋខ្មែរ និងភ្ញៀវទេសចរបរទេសយ៉ាងច្រើនកុះករ បានចូលរួមទស្សនាពិធីដង្ហែក្បួនព្រះមហាក្សត្រសម័យអង្គរដ៏អស្ចារ្យ នៅប្រាសាទអង្គរវត្តនៃព្រឹត្តិការណ៍ “ស្នាមញញឹមនៃកម្ពុជា”</h5></div>
                 </div>
+                <div class="col-4 b h-100">
+                  <div class="col-12  h-70 hover" style="height: 70%; width: 100%;"><img src="https://s9.kh1.co/41/4185c6a9563a6f9b36cdacb67c83b7aa9a164355.jpeg" style="width: 100%;height: 100%;"></div>
+                  <div class="col-12  h-30" style="height: 30%;width: 100%;"><h5 style="color: black;">ភ្ញៀវទេសចរប្រមាណជាង៤ម៉ឺននាក់ បានទៅកម្សាន្ត នៅក្នុងព្រឹត្តិការណ៍ស្នាមញញឹមនៃកម្ពុជា លើកទី២ នៅខេត្តសៀមរាប</h5></div>
+                </div>
+                <div class="col-4  h-100">
+                  <div class="col-12  h-70 hover" style="height: 70%; width: 100%;"><img src="https://www.cpp.org.kh/wp-content/uploads/2020/12/110745.jpeg" style="width: 100%;height: 100%;"></div>
+                  <div class="col-12  h-30" style="height: 30%;width: 100%;"><h5 style="color: black;">ប្រមុខរាជរដ្ឋាភិបាល អបអរសាទរខួប៥ឆ្នាំ នៃការដាក់បញ្ចូលល្បែងទាញព្រ័ត្រក្នុងបញ្ជី​បេតិកភណ្ឌវប្បធម៌អរូបីនៃមនុស្សជាតិរបស់អង្គការយូណេស្កូ(២ ធ្នូ ២០១៥ – ២ ធ្នូ ២០២០)</h5></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Inner Box 2 -->
+          <div class="box-item" style="height: 380px;">
+            <div class="h-100 p-1 text-black">
+
+              <!-- Top -->
+              <div class="row h-50 g-1 mb-1 box-small">
+                <div class="col-2"><div class="row h-100 ">
+                  <div class="col-12  h-50 hover"><img src="https://asset.cambodia.gov.kh/tourism/2025/06/photo_3_2025-06-28_11-23-16-768x476.jpg" style="width: 200px;height:90px"></div>
+                  <div class="col-12  h-50"><h6>ថ្ងៃទី៦ ខែកក្កដា ឆ្នាំ២០២៥ ព្រឹត្តិការណ៍រត់ឆ្លងឧបសគ្គ “PREAH VIHEAR TEMPLE RUN” </h6></div>
+                </div></div>
+                <div class="col-2"><div class="row h-100 ">
+                  <div class="col-12  h-50 hover"><img src="https://phnompenh.gov.kh/wp-content/uploads/2015/05/attractions-phnom-penh-800x380.jpg" style="width: 200px;height: 90px;"></div>
+                  <div class="col-12  h-50"><h6>ស្ថានភាពវិស័យទេសចរណ៍ពិភពលោកឆ្នាំ២០២១ ប្រសើរជាងឆ្នាំ២០២០កម្រិតណា?</h6></div>
+                </div></div>
+                <div class="col-2"><div class="row h-100 ">
+                  <div class="col-12  h-50 hover"><img src="https://thmeythmey25.com/img/article/28-04-2025/1745815127.webp" style="width: 200px;height: 90px"></div>
+                  <div class="col-12  h-50"><h6>វត្តមានទេសចរ អាចផ្ដល់ចំណូលដល់សហគមន៍កំពង់សាមគ្គី និងបានជួយការពារតំបន់ ធម្មជាតិ</h6></div>
+                </div></div>
+                <div class="col-2"><div class="row h-100 ">
+                   <div class="col-12  h-50 hover"><img src="https://asset.cambodia.gov.kh/tourism/2025/06/photo_5_2025-06-30_10-34-39-768x541.jpg" style="width:200px;height: 90px;"></div>
+                  <div class="col-12  h-50"><h6>ទស្សនាកម្រងរូបភាពទេសភាពពី ភ្នំព្រះ ដែលជាតំបន់អេកូទេសចរណ៍ធម្មជាតិ</h6></div>
+                </div></div>
+                <div class="col-4"></div>
+              </div>
+
+              <!-- Bottom -->
+              <div class="row h-50 g-1 box-small">
+                <div class="col-2"><div class="row h-100 ">
+                   <div class="col-12  h-50 hover"><img src="https://cdn.cc-times.com/kh.cc-times.com/media/42060/large/410551212_890456396047913_7339970178606610258_n.jpg?1703225930" style="width:200px;height: 90px"></div>
+                  <div class="col-12  h-50"><h6>រមណីយដ្ឋានទេសចរណ៍២៦កន្លែងក្នុងខេត្តក្រចេះ ត្រៀមទទួលភ្ញៀវទេសចរក្នុងឱកាសឆ្លងឆ្នាំ ខាងមុខនេះ</h6></div>
+                </div></div>
+                <div class="col-2"><div class="row h-100 ">
+                  <div class="col-12  h-50 hover"><img src="https://cdn.cambonomist.com/media/images/World_Tourism_2021__3.2e16d0ba.fill-960x540.jpg" style="width:200px;height: 90px"></div>
+                  <div class="col-12  h-50"><h6>អង្គការទេសចរណ៍ពិភពលោក (UNWTO) បានឱ្យដឹងថា ឧស្សាហកម្មទេសចរណ៍ពិភពលោកក្នុងឆ្នាំ ២០២១ </h6></div>
+                </div></div>
+                <div class="col-2"><div class="row h-100 ">
+                   <div class="col-12 h-50 hover"><img src="https://static.information.gov.kh/rails/active_storage/representations/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNjBaQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--d0edb505a51c5513582334cdd663d5af7c57ee1e/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCam9MY21WemFYcGxTU0lNT1RBd2VEWXdNQVk2QmtWVSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--70cbddbba2e46c7ca8ac0c1f8b8316d88752e16d/937A2604-04EE-4561-A424-135A74C.jpeg" style="width:200px;height:90px"></div>
+                  <div class="col-12 h-50"><h6>រមណីយដ្ឋានទេសចរណ៍ធម្មជាតិទឹកធ្លាក់ភ្នំ៥៣ កំពុងទាក់ទាញភ្ញៀវទេសចរទៅលេង</h6></div>
+                </div></div>
+                <div class="col-2"><div class="row h-100 ">
+                   <div class="col-12 h-50 hover"><img src="https://image.thmeythmey.com/pictures/2024/09/26/imgs__1_.jpg" style="width:200px;height:90px;"></div>
+                  <div class="col-12  h-50"><h6>ឧទ្យានជាតិព្រះមុនីវង្ស «បូកគោ» មានចម្ងាយ១៩០គីឡូម៉ែត្រ ពីរាជធានីភ្នំពេញ </h6></div>
+                </div></div>
+                <div class="col-2"></div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="container ">
+  <div class="header-bar1">
+    
+    <div class="red-shape1">
+      បច្ចេកវិទ្យា
+      <i class="bi bi-chevron-right"></i>
+    </div>
+
+  </div>
+</div>
+
+
+<div class="container">
+  <div class="row scroll-row head-box1">
+
+    <!-- LEFT -->
+    <div class="col-md-4  scroll-item-left ">
+      <div class="row g-0">
+        <div class="col-12 hover bg-dark " style="height:250px; margin-top:10px;">
+          <img src="https://static.information.gov.kh/rails/active_storage/representations/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBK2FNQ0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--116f450ce8139ac8ac9f4cacd8b2f775ac1c278a/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCam9MY21WemFYcGxTU0lNT1RBd2VEWXdNQVk2QmtWVSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--70cbddbba2e46c7ca8ac0c1f8b8316d88752e16d/photo_2026-03-26_16-28-32.jpg" style="width:100%; height:250px; object-fit:cover;">
+        </div>
+        <div class="col-12 bg-info" style="height:130px;"><h5>កម្ពុជាប្រារព្ធទិវាជាតិវិទ្យាសាស្ត្រ បច្ចេកវិទ្យា និងនវានុវត្តន៍ លើកទី២ | ក្រសួងឧស្សាហកម្ម វិទ្យាសាស្រ្ត បច្ចេកវិទ្យា</h5></div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="col-md-8  scroll-item-right mt-2">
+      <div class="row g-0">
+
+        <!-- TOP -->
+        <div class="col-12 " style="height:190px;">
+          <div class="row top-bottom-row h-100 g-0">
+
+            <div class="col-3  ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://cdn.misti.gov.kh/images/medium/20240327072314MIFwbtQPpBoo.jpeg" style="width:200px; height:95px;">
+                </div>
+                <div class="col-12  h-50 mt-1"><h6>កម្ពុជាប្រារព្ធទិវាជាតិវិទ្យាសាស្ត្រ បច្ចេកវិទ្យា និងនវានុវត្តន៍ លើកទី២ | ក្រសួងឧស្សាហកម្ម វិទ្យាសាស្រ្ត បច្ចេកវិទ្យា និងនវានុវត្តន៍</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://www.eccc.gov.kh/images/icts/icts.png" style="width:200px; height:95px;">
+                </div>
+                <div class="col-12  h-50"><h6>បច្ចេកវិទ្យាព័ត៌មាននិងទំនាក់ទំនង - អ.វ.ត.ក.</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://cdn.misti.gov.kh/images/medium/20240327072509Vh9upjKDHjBU.jpeg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>កម្ពុជាប្រារព្ធទិវាជាតិវិទ្យាសាស្ត្រ បច្ចេកវិទ្យា និងនវានុវត្តន៍ លើកទី២ | ក្រសួងឧស្សាហកម្ម វិទ្យាសាស្រ្ត បច្ចេកវិទ្យា និងនវានុវត្តន៍</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12 h-50 hover">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDOxr2FaNDGr7ZavuE-utEq1iwtjkMXSEfuw&s" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>ទំព័រដើម​ - Home - Cambodia Community Tech Center Website | C.T.C Cambodia Community Tech</h6></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+     <div class="col-12 mt-2 " style="height:190px;">
+          <div class="row top-bottom-row h-100 g-0 ">
+
+            <div class="col-3  ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf1Zomrkv4Ok6_kPd4HTswodaKi7aBOj384g&s" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>ការប្រើប្រាស់បច្ចេកវិទ្យាទំនើបក្នុងវិស័យកសិកម្មនៅកម្ពុជាហាក់នៅមានកម្រិត បើធៀបនឹងប្រទេសជិតខាង</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROtGhijBoY9umei6mmsDyWANa7JHUx0eeJEw&s" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>ការ​រី​ចម្រើននៃ​បច្ចេកវិទ្យាឌីជីថល​​ធ្វើឱ្យស្ត្រីនិងកុមារ​ក្លាយជា​ជន​រងគ្រោះ ធ្ងន់ធ្ងរ​ច្រើន​រូប​ភាព​</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://s3.ams.com.kh/education/2022/05/programming-development-technolog-1-scaled.jpg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>បច្ចេកវិទ្យាថ្មីៗ ៤ ប្រភេទកំពុងប្រើប្រាស់លើកកម្ពស់បរិយាបន្នសង្គម</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxH199y8jD6cZqOXxKUK2MY7DMokRx3MeU_w&s" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12 h-50"><h6>English below ] នៅក្នុងកម្មវិធីសន្និសីទសារព័ត៌មានអបអរនិសិត្សឆ្នើមនៃសាលាតិចណូ តំណាងឱ្យកម្ពុជា</h6></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
       </div>
     </div>
 
   </div>
 </div>
-<div class="container-fluid " style="height:380px; background:#000;color: #fff;">
+
+
+<div class="container ">
+  <div class="header-bar2">
+    
+    <div class="red-shape2">
+      ជីវិតនិងសង្គម
+      <i class="bi bi-chevron-right"></i>
+    </div>
+
+  </div>
+</div>
+
+
+<div class="container">
+  <div class="row scroll-row head-box1">
+
+    <!-- LEFT -->
+    <div class="col-md-4  scroll-item-left ">
+      <div class="row g-0">
+        <div class="col-12 hover bg-dark" style="height:250px; margin-top:10px;">
+          <img src="https://pressocm.gov.kh/wp-content/uploads/2024/02/photo_2024-02-26_16-49-38.jpg" style="width:100%; height:250px; object-fit:cover;">
+        </div>
+        <div class="col-12 bg-danger" style="height:130px;"><h5>សម្តេចធិបតី ហ៊ុន ម៉ាណែត៖ កីឡា នាំមកនូវសុខភាពល្អ និងរឹតចំណងសាមគ្គីភាព សុខដុមរមនាក្នុងសង្គមជាតិ </h5></div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="col-md-8  scroll-item-right mt-2">
+      <div class="row g-0">
+
+        <!-- TOP -->
+        <div class="col-12 " style="height:190px;">
+          <div class="row top-bottom-row h-100 g-0">
+
+            <div class="col-3  ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://s3.ams.com.kh/education/2022/12/Volunteerwork.jpg" style="width:200px; height:95px;">
+                </div>
+                <div class="col-12  h-50 mt-1"><h6>ការងារស្ម័គ្រចិត្តផ្តល់បទពិសោធន៍សម្រាប់ជីវិត និងរួមចំណែកជួយសង្គម</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://academiccdn.sgp1.digitaloceanspaces.com/tsktvnews/uploads/2025/10/2_10_2025_a4608.jpg" style="width:200px; height:95px;">
+                </div>
+                <div class="col-12  h-50"><h6>ការសិក្សាស្វែងយល់ពីសង្គម សេដ្ឋកិច្ច ជីវភាព និងមុខរបរ ដើម្បីនិរន្តរភាពដែនជម្រកសត្វព្រៃលំផាត់ – NatureLife</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://image.freshnewsasia.com/2021/2025/11/fn-2025-11-10-11-34-49-863.jpg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>ក្រសួងការងារនឹងរៀបចំពិព័រណ៍ការងារ សន្តិសុខសង្គម និងបណ្តុះបណ្តាលវិជ្ជាជីវៈ នៅខេត្តធំៗ៣ ដើម្បីផ្តល់ឱកា</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12 h-50 hover">
+                  <img src="https://image.freshnewsasia.com/2021/id-154/fn-2022-06-09-04-17-58-9.jpg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>ថ្នាក់ដឹកនាំ និងបុគ្គលិក ខ្មែរ ប៊ែវើរីជីស និង ជីប ម៉ុង ១៧៦នាក់ ស្ម័គ្រចិត្តបរិច្ចាគឈាម</h6></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+     <div class="col-12 mt-2 " style="height:190px;">
+          <div class="row top-bottom-row h-100 g-0 ">
+
+            <div class="col-3  ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://khmernote.com.kh/wp-content/uploads/2025/10/KVP_3344.jpg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>បុគ្គលិក ជីប ម៉ុង ជិត ១៥០ នាក់ ចូលរួមយុទ្ធនាការ «បរិច្ចាគឈាមសង្គ្រោះជីវិត» ដែលរៀបចំដោយ ជីប ម៉ុង</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://cdn.cc-times.com/kh.cc-times.com/media/79590/large/photo_2026-04-02_09-00-47.jpg?1775096379" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>តារាហូលីវូដ Angelina Jolie មកដល់ស្រុកសំឡូតនៃប្រទេសកម្ពុជា - សុីសុីថាមស៍​</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://s3.ams.com.kh/education/2025/10/van-tay-media-OfbyslkgjNg-unsplash-1-scaled.jpg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>ជំនាញជីវិតចំនួន៥ ដែលយុវជនគួរមាន ដើម្បីសម្របខ្លួនក្នុងសង្គម</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/PR-Photos/June-(12)/62a95d68a7ef0_1655266620_medium.jpg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12 h-50"><h6>មកស្គាល់បុគ្គលគំរូ ៨ រូប យុវជនខ្មែរគួរចំណាយពេលស្ដាប់ អាន រៀនសូត្រតាម នឹងនាំ ជីវិតឱ្យល្អប្រសើរ - ជីវិតនិង</h6></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+<div class="container ">
+  <div class="header-bar3">
+    
+    <div class="red-shape3">
+      កីឡា
+      <i class="bi bi-chevron-right"></i>
+    </div>
+
+  </div>
+</div>
+
+
+<div class="container">
+  <div class="row scroll-row head-box1">
+
+    <!-- LEFT -->
+    <div class="col-md-4  scroll-item-left ">
+      <div class="row g-0">
+        <div class="col-12 hover bg-dark" style="height:250px; margin-top:10px;">
+          <img src="https://lh5.googleusercontent.com/proxy/k_Nvbv8-w8rvUx4aLYO75fAVwr2_t9_khCgN4z_24pAqkoXN_CRk3GjrOlf_YoepHu9amB9Rqq3kdohLIHXX-CQBAss6P3UGpZnN76vDhUI" style="width:100%; height:250px; object-fit:cover;">
+        </div>
+        <div class="col-12 bg-warning" style="height:130px;"><h5>សម្តេចតេជោ កោតសរសើរដល់ ក្រុមកីឡាករក្រុមបាល់ទាត់ជម្រើសជាតិកម្ពុជា | សារព័ត៌មាន នគរវត្ត</h5></div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="col-md-8  scroll-item-right mt-2">
+      <div class="row g-0">
+
+        <!-- TOP -->
+        <div class="col-12 " style="height:190px;">
+          <div class="row top-bottom-row h-100 g-0">
+
+            <div class="col-3  ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://cdn.cc-times.com/kh.cc-times.com/images/26092/large/FB_IMG_1669177860362-1024x683.jpg?1726125213" style="width:200px; height:95px;">
+                </div>
+                <div class="col-12  h-50 mt-1"><h6>ព្រឹត្តិការណ៍កីឡាជាតិ និងកីឡាជាតិជនពិការ នឹងប្រព្រឹត្តទៅនៅចុងខែតុលាខាងមុខនេះ</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://gdb.voanews.com/09320000-0a00-0242-3c3b-08dafee25a71_cx0_cy12_cw96_w408_r1_s.jpeg" style="width:200px; height:95px;">
+                </div>
+                <div class="col-12  h-50"><h6>ស៊ីហ្គេម​លើកទី​៣២​នៅ​កម្ពុជា​នឹង​មាន​ការ​ប្រកួត​កីឡា​គុន​ខ្មែរ​ ដោយ​គ្មាន​វត្តមាន​ថៃ</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://nsc.gov.kh/wp-content/uploads/2024/09/Wong-R1.webp" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>កីឡាវាយកូនបាល់ - ពហុកីឡដ្ឋានជាតិ National Sports Complex</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12 h-50 hover">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTecM9U8j8Z67NSkAHGVXSoIuNyHe1CXcmjRA&s" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>ភ្នំពេញ៖ អបអរសាទរ សមាគមកីឡាវាយកូនបាល់ក្រសួងមហាផ្ទៃ ដណ្តើមបានមេដាយសរុបចំនួន ៤គ្រឿង</h6></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+     <div class="col-12 mt-2 " style="height:190px;">
+          <div class="row top-bottom-row h-100 g-0 ">
+
+            <div class="col-3  ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://s3.ams.com.kh/education/2023/06/Fo_cover.jpg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>លក្ខណៈពិសេស ដែលគួរដឹងពីកីឡាបាល់ទាត់ជនពិការភ្នែក Football</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://s.rfi.fr/media/display/14fdfff2-1671-11ea-8f17-005056a99247/w:1024/p:16x9/13412889_1029083953806768_2548486650058547009_n.jpg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>បាល់ទាត់​កម្ពុជា​៖ មោទនភាព​បង្កប់​ដោយ​ឆន្ទៈ​នៃ​ការ​ប្រឹង​ប្រែង​បន្ថែម - ទស្សនៈព្រឹត្តិការណ៍ខ្មែរ - RFI​</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://static.bangkokhospital.com/uploads/2021/03/shutterstock_1902025705.jpg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>Surf Skate មិនថាវាឈឺប៉ុណ្ណាទេ វាអាចមើលថែបាន។ | Bangkok Hospital Headquarter</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://phkaslapartner.com/wp-content/uploads/2023/04/image-4-9-edited.jpg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12 h-50"><h6>ស្វែងយល់ពីកីឡាអូឡាំពិក - Phkasla Partner</h6></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+<div class="container ">
+  <div class="header-bar5">
+    
+    <div class="red-shape5">
+      កម្សាន្ត
+      <i class="bi bi-chevron-right"></i>
+    </div>
+
+  </div>
+</div>
+
+
+<div class="container">
+  <div class="row scroll-row head-box1">
+
+    <!-- LEFT -->
+    <div class="col-md-4  scroll-item-left ">
+      <div class="row g-0">
+        <div class="col-12 hover bg-dark" style="height:250px; margin-top:10px;">
+          <img src="https://static.information.gov.kh/rails/active_storage/representations/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOEZxQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--02dd622167e6712cfe91ef1a462dc8332ab68c16/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCam9MY21WemFYcGxTU0lNT1RBd2VEWXdNQVk2QmtWVSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--70cbddbba2e46c7ca8ac0c1f8b8316d88752e16d/IMG_2825.jpg" style="width:100%; height:250px; object-fit:cover;">
+        </div>
+        <div class="col-12 bg-success" style="height:130px;"><h5>ពលរដ្ឋកម្ពុជាជាច្រើនបាន និងកំពុងរៀបចំផែនការធ្វើដំណើរកម្សាន្ត ក្នុងអំឡុងបុណ្យចូលឆ្នាំថ្មី - ក្រសួងព័ត៌មាន</h5></div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="col-md-8  scroll-item-right mt-2">
+      <div class="row g-0">
+
+        <!-- TOP -->
+        <div class="col-12 " style="height:190px;">
+          <div class="row top-bottom-row h-100 g-0">
+
+            <div class="col-3  ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://gdb.voanews.com/01000000-0aff-0242-f4d9-08dc5d859c24_w408_r1_s.jpg" style="width:200px; height:95px;">
+                </div>
+                <div class="col-12  h-50 mt-1"><h6>អ្នក​រិះគន់​មួយ​ចំនួន​មាន​ចម្ងល់​អំពី​តួលេខ​អ្នក​ដើរ​លេង​កម្សាន្ត ​ក្នុង​ពេល​ចូល​ឆ្នាំ​ខ្មែរ</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://s3.ams.com.kh/education/2023/12/6-1-1024x576.png" style="width:200px; height:95px;">
+                </div>
+                <div class="col-12  h-50"><h6>ដើរកម្សាន្តជាវិធីសាស្ត្រជួយបង្កើនថាមពលជីវិតដ៏អស្ចារ្យ</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4GnVJPVagwzLj9GiLWLNwASRI54Gpq3upeA&s" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>ដំណើរកម្សាន្ត - NagaWorld</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12 h-50 hover">
+                  <img src="https://khmernote.com.kh/wp-content/uploads/2025/09/photo_2025-09-24_07-55-32-2.j.jpg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>ខេត្តកំពតមានភ្ញៀវទេសចរជិត ១៥ម៉ឺននាក់មកសម្រាកកម្សាន្ត </h6></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+     <div class="col-12 mt-2 " style="height:190px;">
+          <div class="row top-bottom-row h-100 g-0 ">
+
+            <div class="col-3  ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://khmernote.com.kh/wp-content/uploads/2024/04/tju7yloholgv-1024x538.jpg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>ឆ្នេរខ្សាច់កម្សាន្តចន្លោះស្ពានចាស់ដល់ស្ពានថ្មី នឹងបើកឱ្យទេសចរចូលលេងកម្សាន្តក្នុងឱកាសចូលឆ្នាំថ្មី -</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE9S4wjvFwav8fRRseXVCFoVyEKR_BUDuoTw&s" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>ទេសចរជាតិ និងអន្តរជាតិជិត២៤លាននាក់ បានដើរកម្សាន្តរយៈពេល៣ថ្ងៃ នាឱកាសបុណ្យចូលឆ្នាំខ្មែរ​</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://jianhua.sgp1.cdn.digitaloceanspaces.com/2025/02/14bfc50a.jpg" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12  h-50"><h6>ខេត្តកែបមានឆ្នេរកម្សាន្តគួរឱ្យទាក់ទាញ ៣ កន្លែង សម្រាប់ភ្ញៀវទេសចរសម្រាកលម្ហែ</h6></div>
+              </div>
+            </div>
+
+            <div class="col-3 ">
+              <div class="row h-100 g-0">
+                <div class="col-12  h-50 hover">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQls-Q0UkM4-FxPkgzTVSz2i4wcD_JuKGA05A&s" style="width:200px; height:95px; object-fit:cover;">
+                </div>
+                <div class="col-12 h-50"><h6>ខេត្តកែប នឹងក្លាយជាតំបន់ទេសចរណ៍សម្រាកលំហែកម្រិតខ្ពស់ គ្មានកាស៊ីណូ គ្មានរោងចក្រសហគ្រាស</h6></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<div class="container-fluid footer" style="height:380px; background:#000;color: #fff;">
   <div class="row h-100">
     <div class="col-lg-4 col-12 d-flex flex-column justify-content-center align-items-center">
       <img src="./photo_2026-04-03_09-57-54.jpg" style="max-width:130px;">
@@ -479,10 +780,60 @@ body{
 
   </div>
 </div>
+
+
+
+
 <script>
 function toggleMenu(){
     document.getElementById("menu").classList.toggle("show");
 }
 </script>
+<script>
+  let slider = document.getElementById("slider");
+  let index = 0;
+  let total = 4;
+
+  function nextSlide() {
+    let width = slider.clientWidth;
+    index = (index + 1) % total;
+
+    slider.scrollTo({
+      left: width * index,
+      behavior: "smooth"
+    });
+  }
+
+  function prevSlide() {
+    let width = slider.clientWidth;
+    index = (index - 1 + total) % total;
+
+    slider.scrollTo({
+      left: width * index,
+      behavior: "smooth"
+    });
+  }
+
+  // auto slide
+  setInterval(() => {
+    nextSlide();
+  }, 3000);
+</script>
+  <script>
+    const navBtns = document.querySelectorAll('.nav-btn');
+    const sections = document.querySelectorAll('.content-section');
+    navBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-target');
+        sections.forEach(sec => sec.classList.add('hidden'));
+        navBtns.forEach(b => b.classList.remove('bg-sky-100', 'text-sky-700'));
+
+        document.getElementById(target).classList.remove('hidden');
+        btn.classList.add('bg-sky-100', 'text-sky-700');
+      });
+    });
+    document.querySelector('[data-target="products"]').classList.add('bg-sky-100', 'text-sky-700');
+  </script>
+
 </body>
 </html>
